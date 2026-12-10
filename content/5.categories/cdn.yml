@@ -28,3 +28,17 @@ services:
     - CDN
     - DNS
     - WAF
+
+- name: GreenPlus CDN
+  description: GreenPlus CDN provides Anycast content delivery, advanced caching, WAF, DDoS protection, distributed DNS, and free SSL certificates across Iranian and international edge locations.
+  logo: https://greenplus.cloud/wp-content/uploads/2024/05/GreenPlus-Logo.png
+  website: https://greenplus.cloud
+  location: Iran
+  flag: /flag/iran.svg
+  tags:
+    - CDN
+    - WAF
+    - DDoS Protection
+    - DNS
+    - SSL
+    - Anycast
