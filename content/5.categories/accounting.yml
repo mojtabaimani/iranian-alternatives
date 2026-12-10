@@ -26,3 +26,13 @@ services:
   tags:
     - Accounting
     - Payroll
+
+- name: Tarazia
+  description: Tarazia is an online accounting platform for Iranian businesses, covering Moodian tax invoicing, bank reconciliation, payroll and insurance, and statutory ledgers. It supports Persian, the Jalali calendar, and Rial payments.
+  website: https://tarazia.online/
+  location: Iran
+  flag: /flag/iran.svg
+  tags:
+    - Accounting
+    - Invoicing
+    - Payroll
