@@ -15,3 +15,11 @@ services:
   flag: /flag/iran.svg
   tags:
   - PaaS
+
+- name: SakooCloud
+  description: SakooCloud provides managed application deployment for multiple programming languages, frameworks, and Docker.
+  website: https://sakoocloud.ir/paas/
+  location: Iran
+  flag: /flag/iran.svg
+  tags:
+  - PaaS

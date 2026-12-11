@@ -28,3 +28,12 @@ services:
     - Object Storage
     - S3-Compatible
     - PaaS
+
+- name: SakooCloud
+  description: SakooCloud provides S3-compatible object storage for applications and file management.
+  website: https://sakoocloud.ir/object-storage/
+  location: Iran
+  flag: /flag/iran.svg
+  tags:
+    - Object Storage
+    - S3-Compatible
